@@ -14,6 +14,7 @@ Converts to
 
     C:\converted files\Doc1.txt
 
+.
 
     C:\diroffiles\a\path\Doc2.doc
 
