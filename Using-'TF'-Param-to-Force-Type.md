@@ -22,5 +22,5 @@ however if use specify -TF (Force Type)
     //or
     DocTo -f "c:\mydir\myfile.doc" -o "c:\myoutputdir\myfile.gdf" -tf 27
 
-You will not recieve an error and the -tf value will be passed directly to Word.
+You will not recieve an error and the -tf integer value (27) will be passed directly to Word.
     
