@@ -22,6 +22,6 @@ Converts to
 
 Converts to
 
-     C:\converted files\a\path\Doc1.txt
+     C:\converted files\a\path\Doc2.txt
      
      
