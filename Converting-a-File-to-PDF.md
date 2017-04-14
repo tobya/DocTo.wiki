@@ -7,4 +7,6 @@ To convert a single file to pdf
 
 To convert a directory of files to pdf
 
-    docto -f "C:\Path\Docs\" -O "C:\Path\PDFs" -t wdFormatPDF       
+    docto -f "C:\Path\Docs\" -O "C:\Path\PDFs" -t wdFormatPDF      
+
+*Please Note* this will only work if the installed version of word allows saveas PDF 
