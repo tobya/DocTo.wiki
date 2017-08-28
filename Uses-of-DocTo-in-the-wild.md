@@ -15,3 +15,7 @@ Internal system to convert .docx files to pdf's on the fly for fast viewing.
 TEALSK12, USA
 -------------
 [TEALS](https://www.tealsk12.org/) is an organization bringing computer science education to US high schools. We're using this tool to automate the packaging of student curriculum assets for instructors (items such as handouts, quizzes, and exams).
+
+P&V, Belgium
+------------
+All our department documentation is stored in Word and Excel documents. It is not easy to perform a search of a word or a string in all our documentation. Thanks to DOCTO/XLSTO, we can generate a text file for each document and we can store a part (we take the first 2.000 chars) of the generated text files in a database. Through an application, we can then perform a quick search in the database.
