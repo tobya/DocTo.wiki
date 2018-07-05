@@ -6,7 +6,7 @@ Webhooks are added by using the `-w`param .
 
 The Url can be a plain file or have some parameters.  The following events call a webhook.
 
-## events
+## Events
 
 ### Converted
 
