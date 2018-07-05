@@ -13,7 +13,7 @@ The following events call a webhook.
 
 Each time a file is converted the url is called with the following parameters.
 
-action=convert
+- **action**=convert
 - **type**=Type of conversion as wdFormat value or integer as input
 - **inputfilename**=Filename of input file
 - **outputfilename**=Filename converted file was written to
@@ -26,7 +26,7 @@ eg.
 
 Each time DocTo fails to convert.
 
-action=error
+- **action**=error
 - **type**=Type of conversion as wdFormat value or integer as input
 - **inputfilename**=Filename of input file
 - **outputfilename**=Filename converted file was written to
