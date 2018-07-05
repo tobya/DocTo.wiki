@@ -2,7 +2,7 @@ Converting files for use with Onedrive
 =======================
 If you need to upgrade a bunch of files to work *without* conversion on OneDrive /Office365 / Word 20XX then you can use DocTo.
 
-If you run docto on a directory to the latest version you can upload to DocTo and you can open your word files in onedrive and edit without conversion.
+If you run docto on a directory to the latest version you can upload to OneDrive and then you can open your Word files in OneDrive and edit without conversion.
 
 
     docto -f "C:\Folder\With\OldFiles" -O "C:\Folder\For\NewFiles"  -T wdFormatDocumentDefault -C 65535
