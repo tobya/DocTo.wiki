@@ -4,7 +4,8 @@ Webhooks are added by using the `-w`param .
 
     docto -f "C:\Dir\FilesToConvert\" -O "C:\DirToOutput" -T wdFormatPDF  -W http://toflidium.com/webhooks/docto/webhook_test.php
 
-The Url can be a plain file or have some parameters.  The following events call a webhook.
+The Url can be a plain or have some parameters.  However currently it must be only http and cannot be https.  
+The following events call a webhook.
 
 ## Events
 
