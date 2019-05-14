@@ -1,6 +1,8 @@
 Welcome to the DocTo wiki!
 
-* [Converting a file to a PDF](https://github.com/tobya/DocTo/wiki/Converting-a-File-to-PDF)
+* Converting Files
+ * [Converting a file to a PDF](https://github.com/tobya/DocTo/wiki/Converting-a-File-to-PDF)
+ * [Converting a File to txt](https://github.com/tobya/DocTo/wiki/Converting-File-to-Text.)
 * [Converting a Directory of Files](https://github.com/tobya/DocTo/wiki/Converting-a-directory-of-files)
 * [Using -TF Parameter](https://github.com/tobya/DocTo/wiki/Using-'TF'-Param-to-Force-Type)
 * [Using Webhooks](https://github.com/tobya/DocTo/wiki/Webhooks)
