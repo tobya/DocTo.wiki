@@ -2,8 +2,10 @@ Sometimes when converting a large batch of files on a regular basis, such as to 
 
 Record any files that take longer than 5 seconds to convert. All files are written to a file called `docto.ignore.txt`
 
-> docto -f c:\myfiles -o c:\myconvertedfiles -t wdpdf -n 5
+> docto -f c:\myfiles -o c:\myconvertedfiles -t wdFormatPDF -n 5
 
 Ignore all files previously written to `docto.ignore.txt` 
 
 > docto -f c:\myfiles -o c:\myconvertedfiles -t wdpdf -nx
+
+
