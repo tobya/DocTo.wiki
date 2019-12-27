@@ -7,3 +7,5 @@ I use this when I generate the docs files from a database source and convert the
 or
 
 >  docto -f c:\files\document.doc -o c:\outfiles\document.txt -t wdFormattxt --deletefiles true
+
+The `true` here is required, otherwise the delete will not happen.
