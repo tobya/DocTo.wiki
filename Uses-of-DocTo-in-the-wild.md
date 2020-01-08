@@ -19,3 +19,7 @@ TEALSK12, USA
 P&V, Belgium
 ------------
 All our department documentation is stored in Word and Excel documents. It is not easy to perform a search of a word or a string in all our documentation. Thanks to DOCTO/XLSTO, we can generate a text file for each document and we can store a part (we take the first 2.000 chars) of the generated text files in a database. Through an application, we can then perform a quick search in the database.
+
+Seedgou
+------------
+Archive .doc/.docx files to .pdf files to view files on mobile device without Microsoft Word. Converting to pdf could maintain the layout of equations, tables, pictures, etc. 
