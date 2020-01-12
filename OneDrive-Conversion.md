@@ -1,4 +1,4 @@
-Converting files for use with Onedrive
+Converting Word Documents for use with Onedrive
 =======================
 If you need to upgrade a bunch of files to work *without* conversion on OneDrive /Office365 / Word 20XX then you can use DocTo.
 
