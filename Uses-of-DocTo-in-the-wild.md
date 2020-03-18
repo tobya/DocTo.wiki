@@ -1,7 +1,7 @@
 In the Wild
 ===========
 
-If you are using DocTo or XLSto somewhere, please edit this page and leave details of what you are doing with it.  If you need any additional features either Create a New Issue or send a pull request.
+If you are using DocTo somewhere, please edit this page and leave details of what you are doing with it.  If you need any additional features either Create a New Issue or send a pull request.
 
 Agile Pain Relief Consulting
 -------------------------
