@@ -7,7 +7,7 @@ Agile Pain Relief Consulting
 -------------------------
 Convert workbooks authored as word documents to PDFs before printing so we get consistent repeatable results.
 
-Ballymaloe Cookery School
+[Ballymaloe Cookery School](http://cookingisfun.ie)
 -------------------------
 Internal system to convert Recipe Document .doc files to pdf's on the fly for downloading from website.
 
