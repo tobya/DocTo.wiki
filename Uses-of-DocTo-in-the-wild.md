@@ -31,3 +31,7 @@ Archive .doc/.docx files to .pdf files to view files on mobile device without Mi
 Kolej Profesional MARA, Malaysia
 ------------
 Converts lecturer's lesson plan from .doc/.docx to .pdf for manipulation on server-side.
+
+[Task Force IT-Consulting GmbH](https://taskforce-it.de/), Germany
+------------
+Built a [Node.js wrapper](https://www.npmjs.com/package/node-docto) to use it in the [Profound.js](https://www.profoundlogic.com/profoundjs/) framework for client applications.
