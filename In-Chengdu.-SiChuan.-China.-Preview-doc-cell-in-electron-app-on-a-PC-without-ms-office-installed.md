@@ -1,0 +1,1 @@
+We use DocTo to convert docx/doc/xlsx/xls to PDF and HTML as an "official way" (against use mammothjs/xlsx as an "Un-official way"), and pack the output file in a way then preview them in electron-app on a PC without office installed! DocTo is the best we've found which can adapt office "save as" function! Bravo!
