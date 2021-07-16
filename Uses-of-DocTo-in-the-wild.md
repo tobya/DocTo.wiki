@@ -36,6 +36,6 @@ Converts lecturer's lesson plan from .doc/.docx to .pdf for manipulation on serv
 ------------
 Built a [Node.js wrapper](https://www.npmjs.com/package/node-docto) to use it in the [Profound.js](https://www.profoundlogic.com/profoundjs/) framework for client applications.
 
-Chengdu.Sichuan.China. Preview docs and cells in a PC with ou ms-office installed
+Chengdu.Sichuan.China. Preview docs and cells in a PC with out ms-office installed
 ------------
 We use DocTo to convert docx/doc/xlsx/xls to PDF and HTML as an "official way" (against use mammothjs/xlsx as an "Un-official way"), and pack the output file in a way then preview them in electron-app on a PC without office installed! DocTo is the best we've found which can adapt office "save as" function! Bravo!
