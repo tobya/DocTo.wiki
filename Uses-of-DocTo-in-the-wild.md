@@ -39,3 +39,7 @@ Built a [Node.js wrapper](https://www.npmjs.com/package/node-docto) to use it in
 Chengdu.Sichuan.China. Preview docs and cells in a PC with out ms-office installed
 ------------
 We use DocTo to convert docx/doc/xlsx/xls to PDF and HTML as an "official way" (against use mammothjs/xlsx as an "Un-official way"), and pack the output file in a way then preview them in electron-app on a PC without office installed! DocTo is the best we've found which can adapt office "save as" function! Bravo!
+
+AdvanceQC Canada
+------------
+Use to convert office and text documents to PDF for native browser access.  Wonderful utility!
