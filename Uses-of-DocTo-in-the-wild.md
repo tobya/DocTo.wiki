@@ -43,3 +43,7 @@ We use DocTo to convert docx/doc/xlsx/xls to PDF and HTML as an "official way" (
 AdvanceQC Canada
 ------------
 Use to convert office and text documents to PDF for native browser access.  Wonderful utility!
+
+[@hrst](https://github.com/hrst)
+------------
+Used on Windows Server to automatically convert .docx documents to PDF. It works very reliable and the author even added additional parameters that allow to convert to PDF/A and use the "Minimal Size" setting in MS Word. Thank you very much!
