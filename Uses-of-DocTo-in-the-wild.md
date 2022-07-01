@@ -47,3 +47,7 @@ Use to convert office and text documents to PDF for native browser access.  Wond
 [@hrst](https://github.com/hrst)
 ------------
 Used on Windows Server to automatically convert .docx documents to PDF. It works very reliable and the author even added additional parameters that allow to convert to PDF/A and use the "Minimal Size" setting in MS Word. Thank you very much!
+
+MGset ERP France
+------
+DocTo is used in an integrated document merger tool. Giving the possibility to merge PDF files with Word files on the fly.
