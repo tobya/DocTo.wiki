@@ -2,6 +2,8 @@ Several Issues have been raised that are to do with user rights issues when tryi
 
 [#152](https://github.com/tobya/DocTo/issues/152), #46
 
+- #46
+
 These seem to be fixed by some stackoverflow articles linked in 
 
 [#57](https://github.com/tobya/DocTo/issues/57)
