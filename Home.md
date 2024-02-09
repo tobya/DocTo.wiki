@@ -11,3 +11,7 @@ Converting Files
 ~In Use
 --
 * [Use of DocTo in the Wild](https://github.com/tobya/DocTo/wiki/Uses-of-DocTo-in-the-wild)
+
+### Release Procedure
+
+https://github.com/tobya/DocTo/wiki/Release-Procedure
