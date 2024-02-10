@@ -3,6 +3,7 @@
 Since I have several times done a new release incorrectly, I'm making a note here.
 
 - Create Release in Github
+- Change version in Delphi
 - Change Version in Mainutils.pas
 - Change version tag 32 bit
 
