@@ -51,3 +51,8 @@ Used on Windows Server to automatically convert .docx documents to PDF. It works
 MGset ERP France
 ------
 DocTo is used in an integrated document merger tool. Giving the possibility to merge PDF files with Word files on the fly.
+
+Antora Office to PDF Extension
+------
+
+DocTo is used by the Antora Office to PDF Extension (npm package: @opendevise/antora-office-to-pdf-extension) to automatically convert office documents to PDF at build time. References to the office documents become references to the generated PDF in the published site. Antora is a static site generator for creating documentation sites.
