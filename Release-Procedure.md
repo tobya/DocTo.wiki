@@ -14,5 +14,5 @@ https://github.com/tobya/DocTo/blob/e1f87664064ec32138467622e2dc5453af21def9/src
 - Change version tag 64 bit
 - Build 64 bit version 
 - zip 64 bit version docto_64.zip
-- Upload both files to Release.
+- Upload both zip files and x64 .exe to Release.
 - Release!
