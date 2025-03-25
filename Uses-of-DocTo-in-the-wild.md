@@ -56,3 +56,7 @@ Antora Office to PDF Extension
 ------
 
 DocTo is used by the Antora Office to PDF Extension (npm package: @opendevise/antora-office-to-pdf-extension) to automatically convert office documents to PDF at build time. References to the office documents become references to the generated PDF in the published site. Antora is a static site generator for creating documentation sites.
+
+France, personal use
+--------------------
+Used to replace Pandoc (which is a great tool but requires a lot of additional setup to generate PDF), to automatically generate PDF from a home-made software I use to write my novels in .md format : my software (.md) -> Pandoc (.docx with own styling) -> DocTo (.pdf)
