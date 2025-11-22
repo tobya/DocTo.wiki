@@ -7,7 +7,7 @@ Since I have several times done a new release incorrectly, I'm making a note her
 - Change Version in Mainutils.pas
 - Change version tag 32 bit
 
-https://github.com/tobya/DocTo/blob/e1f87664064ec32138467622e2dc5453af21def9/src/MainUtils.pas#L36-L39
+
 
 - Build 32 bit version 
 - zip 32 bit version docto_32.zip
@@ -16,3 +16,6 @@ https://github.com/tobya/DocTo/blob/e1f87664064ec32138467622e2dc5453af21def9/src
 - zip 64 bit version docto_64.zip
 - Upload both zip files and x64 .exe to Release.
 - Release!
+
+### Versioning Tag 
+https://github.com/tobya/DocTo/blob/e1f87664064ec32138467622e2dc5453af21def9/src/MainUtils.pas#L36-L39
