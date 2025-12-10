@@ -18,4 +18,4 @@ Since I have several times done a new release incorrectly, I'm making a note her
 - Release!
 
 ### Versioning Tag 
-https://github.com/tobya/DocTo/blob/e1f87664064ec32138467622e2dc5453af21def9/src/MainUtils.pas#L36-L39
+https://github.com/tobya/DocTo/blob/main/src/MainUtils.pas#L36-L39
