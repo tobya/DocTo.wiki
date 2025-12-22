@@ -8,6 +8,12 @@ Converting Files
 * [Using -TF Parameter](https://github.com/tobya/DocTo/wiki/Using-'TF'-Param-to-Force-Type)
 * [Firing a Webhook on conversion](https://github.com/tobya/DocTo/wiki/Webhooks)
 
+## Parameters
+
+- [All Parameters Explained](https://github.com/tobya/DocTo/blob/main/pages/all/index.md)
+
+
+
 ~In Use
 --
 * [Use of DocTo in the Wild](https://github.com/tobya/DocTo/wiki/Uses-of-DocTo-in-the-wild)
